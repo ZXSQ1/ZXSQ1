@@ -1,8 +1,4 @@
-- 👋 Hi, I’m @ZXSQ1
-- 👀 I’m interested in Low Level Systems programming.
-- 🌱 I’m currently learning about Web Development.
-- 💞️ I’m looking to collaborate on ?.
-- 📫 How to reach me: ?.
+
 
 <!---
 ZXSQ1/ZXSQ1 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
